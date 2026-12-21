@@ -174,26 +174,9 @@ class PWElementExhibitors extends PWElements
                 <div id="main-content" class="pwe-row-border">
                     <div class="pwe-border-top-left"></div>
                 </div>
-                    <!-- benefit-container -->' .
-            self::languageChecker(
-                <<<PL
-                    <div class="pwe-row-benefits">
-                        <div class="pwe-benefits" style="justify-content: center;">
-                            <div class="pwe-benefit-item">
-                                <div class="pwe-benefit-img">
-                                    <img src="/wp-content/plugins/pwe-media/media/ulga_pl.png" style="width: 100%; height: auto;" alt="Strefa Networkingu">
-                                </div>
-                                <div class="pwe-btn-container" style="padding: 18px;">
-                                    <span>
-                                        <a class="pwe-button btn btn-accent btn-flat" href="https://warsawexpo.eu/dla-organizatorow/#ulga"  target="_blank">Zobacz szczegóły</a>
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    PL
-            )
-            . '<div class="pwe-row-benefits">
+                    <!-- benefit-container -->
+            
+                <div class="pwe-row-benefits">
                     <div class="pwe-benefits">
 
                     <!-- benefit-item -->
